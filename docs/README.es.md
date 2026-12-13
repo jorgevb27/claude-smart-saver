@@ -71,11 +71,11 @@
 flowchart LR
     A[Claude Code] -- JSON de la barra --> B(saver.py status)
     B --> C[(local.db<br/>SQLite)]
-    A -- hooks: UserPromptSubmit<br/>PreToolUse · PostToolUse · Stop --> D(saver.py hook)
+    A -->|"hooks: UserPromptSubmit<br/>PreToolUse · PostToolUse · Stop"| D(saver.py hook)
     D --> C
     C --> E{Nivel}
-    E -->|normal / eco / intensivo / reserva| F[Guía breve inyectada<br/>en el contexto de Claude]
-    E -->|tarea crítica| G[Verificación completa,<br/>sin recortes]
+    E -->|"normal / eco / intensivo / reserva"| F[Guía breve inyectada<br/>en el contexto de Claude]
+    E -->|"tarea crítica"| G[Verificación completa,<br/>sin recortes]
     C --> H["/saver · Terminal · Panel web"]
 ```
 

@@ -73,11 +73,11 @@ O **Smart Saver** é uma skill com hooks para o **Claude Code** que monitora em 
 flowchart LR
     A[Claude Code] -- JSON da barra --> B(saver.py status)
     B --> C[(local.db<br/>SQLite)]
-    A -- hooks: UserPromptSubmit<br/>PreToolUse · PostToolUse · Stop --> D(saver.py hook)
+    A -->|"hooks: UserPromptSubmit<br/>PreToolUse · PostToolUse · Stop"| D(saver.py hook)
     D --> C
     C --> E{Nível}
-    E -->|normal / eco / intensivo / reserva| F[Orientação curta injetada<br/>no contexto do Claude]
-    E -->|tarefa crítica| G[Verificação completa,<br/>sem cortes]
+    E -->|"normal / eco / intensivo / reserva"| F[Orientação curta injetada<br/>no contexto do Claude]
+    E -->|"tarefa crítica"| G[Verificação completa,<br/>sem cortes]
     C --> H["/saver · Terminal · Painel web"]
 ```
 

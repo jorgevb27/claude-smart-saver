@@ -73,11 +73,11 @@
 flowchart LR
     A[Claude Code] -- 狀態列 JSON --> B(saver.py status)
     B --> C[(local.db<br/>SQLite)]
-    A -- hooks: UserPromptSubmit<br/>PreToolUse · PostToolUse · Stop --> D(saver.py hook)
+    A -->|"hooks: UserPromptSubmit<br/>PreToolUse · PostToolUse · Stop"| D(saver.py hook)
     D --> C
     C --> E{等級}
-    E -->|normal / eco / 加強 / 保留| F[注入簡短指引<br/>至 Claude 的上下文]
-    E -->|關鍵任務| G[完整驗證<br/>不精簡]
+    E -->|"normal / eco / 加強 / 保留"| F[注入簡短指引<br/>至 Claude 的上下文]
+    E -->|"關鍵任務"| G[完整驗證<br/>不精簡]
     C --> H["/saver · 終端機 · 網頁面板"]
 ```
 
