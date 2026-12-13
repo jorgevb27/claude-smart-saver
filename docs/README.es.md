@@ -9,6 +9,7 @@
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-skill-D97757?style=for-the-badge)
 ![Local](https://img.shields.io/badge/datos-100%25%20locales-102b3e?style=for-the-badge)
 ![Plataformas](https://img.shields.io/badge/Windows%20·%20Linux%20·%20WSL-compatible-0b1e2c?style=for-the-badge)
+![Licencia](https://img.shields.io/badge/licencia-MIT-green?style=for-the-badge)
 
 ### Mirá tus límites en vivo. Gastá tokens con intención. Mantené la calidad donde importa.
 
@@ -285,6 +286,6 @@ Usá un perfil (<code>CLAUDE_CONFIG_DIR</code>) por cuenta.
 
 <div align="center">
 
-Hecho con 💚 para la comunidad de Claude Code · Si te sirve, dejá una ⭐
+Hecho con 💚 para la comunidad de Claude Code · Si te sirve, dejá una ⭐ · [Licencia MIT](../LICENSE)
 
 </div>

@@ -9,6 +9,7 @@
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-skill-D97757?style=for-the-badge)
 ![Local](https://img.shields.io/badge/data-100%25%20local-102b3e?style=for-the-badge)
 ![Platforms](https://img.shields.io/badge/Windows%20·%20Linux%20·%20WSL-supported-0b1e2c?style=for-the-badge)
+![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
 
 ### See your limits live. Spend tokens on purpose. Keep the quality where it matters.
 
@@ -285,6 +286,6 @@ Use one profile (<code>CLAUDE_CONFIG_DIR</code>) per account.
 
 <div align="center">
 
-Made with 💚 for the Claude Code community · If it helps you, leave a ⭐
+Made with 💚 for the Claude Code community · If it helps you, leave a ⭐ · [MIT License](LICENSE)
 
 </div>

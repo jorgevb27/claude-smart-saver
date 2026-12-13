@@ -9,6 +9,7 @@
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-skill-D97757?style=for-the-badge)
 ![本機](https://img.shields.io/badge/資料-100%25%20本機-102b3e?style=for-the-badge)
 ![平台](https://img.shields.io/badge/Windows%20·%20Linux%20·%20WSL-支援-0b1e2c?style=for-the-badge)
+![授權](https://img.shields.io/badge/授權-MIT-green?style=for-the-badge)
 
 ### 即時掌握額度，有意識地使用 tokens，在關鍵處保持品質。
 
@@ -285,6 +286,6 @@ py -3 $s bench pass     # 4. 或：bench fail
 
 <div align="center">
 
-用 💚 為 Claude Code 社群打造 · 如果對你有幫助，請給個 ⭐
+用 💚 為 Claude Code 社群打造 · 如果對你有幫助，請給個 ⭐ · [MIT 授權](../LICENSE)
 
 </div>
